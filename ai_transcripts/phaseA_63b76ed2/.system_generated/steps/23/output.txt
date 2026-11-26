@@ -1,0 +1,12 @@
+Created At: 2026-11-25T10:25:07Z
+Completed At: 2026-11-25T10:25:10Z
+The search for "site:github.com/laude-institute/harbor "n-attempts" OR "n_attempts" "-k"" returned the following summary:
+In the **harbor-framework/harbor** repository (formerly associated with the Laude Institute), the configuration and CLI parameter historically known as `n_attempts` (often mapped to `-k` / `--n-attempts`) has been deprecated and **renamed to `n_samples`** along with corresponding config schema migrations[1][2]. 
+
+Legacy configurations, unversioned viewer overrides, and older JSON files containing `n_attempts` are automatically normalized to `n_samples` in newer versions of the framework[1].
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGstHEwvyy5umh3kW2y0RIih7mNk-KyGKKPzp7KClihUxvNWmyVM7cp5MhVlkPRvR9B1gKeZm8rX6eqSmMEwZuK-gzeZPmwbGURqzzw3XsEzCh2ytYQrwWVhfG2b6WY2kTx6IS4L0kEtQ==)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAIi66UKLTDekSuuLLnmZC05lHcUuac9vfYiA9xRUgepC97JuMh-dCyuz0EMKXeoepWj9JJpsQCTW_F1z9ElyWfXh0kHlGHeSTuxEonQCACMKz9a_c0a4Dwqjp6Ke5zf0l52CaUBE=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

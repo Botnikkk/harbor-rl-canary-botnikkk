@@ -1,0 +1,24 @@
+Created At: 2026-11-25T10:25:07Z
+Completed At: 2026-11-25T10:25:14Z
+The search for "site:harborframework.com/docs "n-attempts" OR "n-concurrent" OR "-k"" returned the following summary:
+In the **Harbor** framework documentation, `--n-attempts` (or `n_attempts`) and `--n-concurrent` (or `n_concurrent_trials`) are command-line options and configuration parameters used to control how evaluation jobs, trials, and agent runs are executed[1]:
+
+* **`--n-attempts` (or `n_attempts`)**: Specifies the desired number of independent attempts (or trials) to run per task[1]. If a job is resumed later, Harbor will automatically detect and execute only the missing attempts[1]. *(Note: In recent repository updates, `n_attempts` has also been referred to or updated as `n_samples` in certain contexts[2]).*
+* **`--n-concurrent` (or `n_concurrent_trials`)**: Sets the maximum number of trials that Harbor is allowed to run concurrently (in parallel)[1], which is useful for scaling evaluations locally via Docker or across cloud infrastructure providers (like Daytona, Modal, etc.)[3][4]. 
+
+*Example usage via CLI[3][4]:*
+```bash
+harbor run --dataset terminal-bench@2.0 \
+           --agent claude-code \
+           --model anthropic/claude-opus-5-5 \
+           --n-concurrent 4 \
+           --n-attempts 1
+```
+
+Sources:
+[1] [nvidia.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWcOm9ITHGER0PIC43CFFbtlllmN4BC0ejtk3VDfn9_xmWYpqS5jUgnHtZ5y7RrtJ1_L1RRE9BGMKbM0dJfKe61X7-22Itlhww78ef3bJ4g13zsZH0nmHB3cETsdXKjwoWnvhWuOMHFXZyN5qzBK9VwVio8OaWoT5PtJxfFN52WqX4SuPfJguu1e-qR165)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6ZDlNfTuUUQl4KZoN3kkUbkFE0foyt1yOKpt45x-is_zewMA-24QhU3Q6BMm0tOuLBe2NqASwq8068-fmj_RKZ1Fo6vmZsWWSuzgTeTpRyKc2YtYaZsPI0YbGAIm5FzeIqCe9ORUFxA==)
+[3] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMgTxDgxGAr3Kx2MYX_ojz13PzOfeQ_8x-4jYzJmZdpQbxQCPIF3R8P7lrFwh_AlwSEtKjEhfGZOt-sRy96mpEgjOCjAkbPu3POGKeQn5u4Ay1zjxpWLBkVY_gBWAinQ==)
+[4] [harborframework.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBv-y40Kqs-nSW88PzPskOpBAJtSHI9UQENEj1GY3lOdZ-H_AXphzmzWjedoyVFrSKXwJQfPPkebdbyKkrNU6Ybt21ZVqkPxxP4QwtrMtCvCf4KGdTdD-8APByFFOfe-3wfUoIyy6TsdUHKMKEAieFX8GlVjpz8TM=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

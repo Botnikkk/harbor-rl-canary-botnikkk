@@ -1,0 +1,24 @@
+Created At: 2026-11-25T10:24:52Z
+Completed At: 2026-11-25T10:24:58Z
+The search for ""harbor" cli "-k" "-n" n-attempts n-concurrent" returned the following summary:
+In the **Harbor** framework CLI (`harbor run`)[1], the flags `-k` and `-n` are used to control execution repetition and parallelism:
+
+* **`-k`, `--n-attempts` (`n-attempts`)**: Specifies the number of independent execution attempts per task (eval case)[1]. This is typically used to measure consistency and calculate metrics like pass@$k$[2].
+* **`-n`, `--n-concurrent` (`n-concurrent`)**: Specifies the maximum number of trials that can run concurrently at the same time[1].
+
+### Example Usage:
+To run a dataset with 3 attempts per task and a concurrency limit of 4 parallel trials:
+
+```bash
+harbor run --dataset terminal-bench@2.0 \
+  --agent claude-code \
+  --model anthropic/claude-opus-5-5 \
+  -k 3 \
+  -n 4
+```
+
+Sources:
+[1] [review-bench.ai](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeh9dOnoazxBXPjbCe_C7V8t7ei02Z4wvWZpWiCObn7QomkyoaVk61mHiT0zZduQc3B7hb1lQiDcXv6-pRG6emmkH7AxnNE-2ZMC6-74uTu3nj)
+[2] [aievals.co](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMQZr0DKwS2Trg0ig9Bgg_fRzrTG9RVgiY6SSvCe9p6osn7482BjmCB5eg66LJu5yJGvFW7ixwVciMvPeLIxsQtUgnr6Wbv_rn6oeDNgBq38cySCMy_Gmckw==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

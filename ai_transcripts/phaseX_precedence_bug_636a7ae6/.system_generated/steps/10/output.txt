@@ -1,0 +1,5 @@
+Created At: 2026-11-25T20:17:04Z
+Completed At: 2026-11-25T20:17:08Z
+Command failed to run: remote error: run bash: fork/exec /snap/antigravity-cli/26/bin/bash: permission denied.
+
+No output from the command.

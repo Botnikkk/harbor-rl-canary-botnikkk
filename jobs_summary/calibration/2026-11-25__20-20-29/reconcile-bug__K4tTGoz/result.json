@@ -1,0 +1,124 @@
+{
+    "schema_version": 1,
+    "id": "d30c046a-eaa1-434b-ac75-f51cce462829",
+    "task_name": "harbor/reconcile-bug",
+    "trial_name": "reconcile-bug__K4tTGoz",
+    "trial_uri": "file:///root/harbor-rl-canary-botnikkk/jobs/2026-11-25__20-20-29/reconcile-bug__K4tTGoz",
+    "task_id": {
+        "path": "tasks/reconcile-bug"
+    },
+    "source": null,
+    "task_checksum": "b217f6a371afb590d5a5ee7a68d6f8e9085ddd1bba1bedd5717f9b0f8b189e22",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "tasks/reconcile-bug",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "reconcile-bug__K4tTGoz",
+        "trials_dir": "jobs/2026-11-25__20-20-29",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "oracle",
+            "import_path": null,
+            "model_name": null,
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "d98328fd-a739-49e3-838b-03ed2309c1ef",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "oracle",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "shared",
+    "exception_info": null,
+    "started_at": "2026-11-25T20:20:29.860253Z",
+    "finished_at": "2026-11-25T20:20:44.772457Z",
+    "environment_setup": {
+        "started_at": "2026-11-25T20:20:29.888654Z",
+        "finished_at": "2026-11-25T20:20:36.600977Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-11-25T20:20:36.601047Z",
+        "finished_at": "2026-11-25T20:20:36.601135Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-11-25T20:20:36.601334Z",
+        "finished_at": "2026-11-25T20:20:37.500694Z"
+    },
+    "verifier": {
+        "started_at": "2026-11-25T20:20:38.462417Z",
+        "finished_at": "2026-11-25T20:20:40.707685Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

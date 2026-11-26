@@ -1,0 +1,34 @@
+Created At: 2026-11-25T10:24:52Z
+Completed At: 2026-11-25T10:25:02Z
+The search for "harborframework.com "harbor run" -k -n" returned the following summary:
+In the **Harbor framework** (`harborframework.com`), which is an open-source tool for evaluating and optimizing AI agents and language models in sandboxed environments[1][2], the `harbor run` command executes evaluation jobs[3]. 
+
+Depending on the context of your `-k` and `-n` flags (or shorthand flags you are querying), here is how parameters and concurrency are typically handled in `harbor run`:
+
+### Common Flag Meanings in `harbor run`:
+* **`-n` / `--n-concurrent`**: Controls the level of parallelism, defining how many trial environments run concurrently (e.g., `--n-concurrent 4` or `--n-concurrent 100`)[1]. 
+* **`-k` / `--config`**: Often used to specify a configuration file (like a `config.yaml` or JSON job specification) for multi-agent/multi-dataset sweeps[4][5][6]. Alternatively, in some CLI contexts, custom arguments or keys may be passed via agent-specific flags (`--ak`).
+
+### Typical Quickstart Structure:
+```bash
+harbor run --dataset <dataset-name> --agent <agent-name> --model <model-name> --n-concurrent <number>
+```
+Or using short flags:
+```bash
+harbor run -d "<dataset@version>" -m "<model>" -a "<agent>"
+```[1]
+
+To see the exact description of `-k`, `-n`, and all available options directly in your terminal for your installed version, run:
+```bash
+harbor run --help
+```[1]
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3VgEvFd4CZfUv19sDGN3wRKHYW841MhckAIpodfQHFD6eXi1n-iJe4UfiORBz00g-JJGdfSUUJ6fEE2quvdRgp6CHoi9DUAeb4MB1ct1UB6Vzje5v3W7jG5PV9NbKkPw=)
+[2] [checkops.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGztBV5o7SWlDGSy1w3GAuhev1lwO0-6N_xRiwFaFiHVvP--09TsD5oF3nC5u1EANo8g0cFhqc-EYqP0XEVjHCyf58AnRCW-6M6IVrU0mA41CUf9M8wuJU=)
+[3] [harborframework.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYIE5ruWzE6mUV1ISSHtGrSunJHcKTQ8KRE2i8OiXdIRHho7upLMlydcETaf_05BmkRj_yibHaeKf75pajj50sLkNKGtPZ1qeNeiX4a6QVjfakqLtK-eklYZ34gK5r_Cz88RCQ)
+[4] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBrjF3qKytqx4dyyWGmZDFkC6DvK6MNqFx2p7XFfq1JFC0EQWaE1LMbryzYEriZNAKYewtUWA4k9oYOoYyfzXQwYWLWnc6OrHecZj1RvCRMu8Ynq0DRf8X5_kp_6-XIj-iz2a9690=)
+[5] [harborframework.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpe6Ftf8HSAKAvpmhZq1GUg3wllzjuctLpnTSdPxWHSKdwWnR12Jx3EGjhXQMdkFT2kFoRuLfcDYb-bjVIaX4TpLpmRd3--3PAhgi-RRK8BPT2Y1Rp_Lf0qzUXUlF6ugmZT0QljtGv)
+[6] [harborframework.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFIEiM77Oy6pc7SQJcc1gMnebZbHz0Xb8vVOVEsyC82n_LeSo8bN1iqxrU1EEPo0ZCK9XlmotoWzC4FZ6-1K0SgmGhmNbpTKmrye57kQSfp9CUzFxQzUz_Qcb1Kn8v5StODA==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

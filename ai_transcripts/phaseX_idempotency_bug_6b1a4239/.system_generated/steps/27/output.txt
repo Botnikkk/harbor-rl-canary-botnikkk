@@ -1,0 +1,5 @@
+Created At: 2026-11-25T19:57:59Z
+Completed At: 2026-11-25T19:58:01Z
+Command failed to run: connecting to sandbox server: read unix @->@: recvmsg: connection reset by peer.
+
+No output from the command.
